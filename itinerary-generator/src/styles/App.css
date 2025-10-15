@@ -1,0 +1,18 @@
+
+.app-container {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #f6f8fc;
+  box-sizing: border-box;
+}
+
+.heading {
+  color: #5d42ec;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 800;
+  font-size: 2.2em;
+  margin: 24px 0 24px 0;
+  text-align: center;
+}

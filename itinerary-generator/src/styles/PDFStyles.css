@@ -1,0 +1,21 @@
+.pdf-section {
+  text-align: center;
+  padding: 32px 0;
+}
+
+.generate-btn, .back-btn {
+  background: #5d42ec;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 13px 28px;
+  margin-top: 25px;
+  font-size: 1.07em;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: background 0.2s;
+}
+
+.generate-btn:hover, .back-btn:hover {
+  background: #514398;
+}
